@@ -1,0 +1,7 @@
+{
+  "name": "ITI Tracker & Coordinator System",
+  "description": "A comprehensive management system for Industrial Training Institutes to track trainee data, instructor details, and verification processes with automated reporting.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
